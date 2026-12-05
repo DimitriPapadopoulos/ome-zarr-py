@@ -19,7 +19,7 @@ It can be built locally with::
 
 Or, if you prefer using pip:
 
-    $ pip install .[docs]
+    $ pip install --group docs .
     $ sphinx-build -b html docs/source/ docs/build/
 
 Tests
@@ -37,7 +37,8 @@ To enable pre-commit code validation::
 Release process
 ---------------
 
-This repository uses `setuptools_scm` to manage version numbers.
+This repository uses `flit_scm` (built on `setuptools_scm`) to derive version
+numbers from git tags.
 
 Go to https://github.com/ome/ome-zarr-py/releases and click on `Draft a new release`.
 
