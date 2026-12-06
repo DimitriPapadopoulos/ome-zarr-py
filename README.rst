@@ -17,7 +17,7 @@ It can be built locally with::
 
     $ uv run --group docs sphinx-build -b html docs/source/ docs/build/
 
-Or, if you prefer using pip:
+Or, if you prefer using pip::
 
     $ pip install .[docs]
     $ sphinx-build -b html docs/source/ docs/build/
